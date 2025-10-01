@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ClothShop Premium</title>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;500&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+ <a href="index.html" class="logo">
+  <img src="whitelogo.png" alt="Urban Threads Logo">
+</a>
+
+  
+  <div class="nav-links">
+    <a href="#">Home</a>
+    <a href="#">Shop</a>
+    <a href="#">Offers</a>
+    <a href="#">Contact</a>
+  </div>
+
+  <input type="text" id="searchInput" placeholder="Search products...">
+  
+  <div class="cart">
+    <i class="fas fa-shopping-cart"></i> Cart(<span id="cartCount">0</span>)
+  </div>
+</nav>
+
+
+<!-- Hero Section 
+<div class="hero" id="heroBanner">
+  <img id="offerImage" src="offer3.jpg" alt="Featured Collection">
+  <div class="overlay">
+  <h1>Summer Collection - 20% OFF!</h1> 
+    <button onclick="alert('Shop Now clicked')">Shop Now</button>
+  </div> 
+</div> -->
+<!-- Hero Section -->
+<div class="hero" id="heroBanner">
+  <img id="offerImage" src="offer3.jpg" alt="Featured Collection">
+  <button class="hero-btn" onclick="scrollToProducts()">Shop Now</button>
+</div>
+<span class="scroll-indicator">&#x25BC;</span>
+<!-- Products Grid -->
+<div class="products" id="productGrid"></div>
+
+<!-- Footer -->
+<div class="footer">
+  <div class="footer-links">
+    <a href="#">About</a>
+    <a href="#">FAQ</a>
+    <a href="#">Contact</a>
+  </div>
+  <p>Address: 123, Cloth Street, Indore</p>
+  <p>Contact: +91-XXXXXXXXXX | 
+     <a href="#"><i class="fab fa-instagram"></i></a>
+     <a href="#"><i class="fab fa-facebook"></i></a>
+  </p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

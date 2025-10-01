@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ClothShop Admin Panel</title>
+  
+  <!-- Link to your existing CSS -->
+  <link rel="stylesheet" href="style.css">
+  
+  <!-- FontAwesome for icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <div class="admin-panel">
+    <h2>Admin Panel</h2>
+
+    <!-- Update Hero Banner -->
+    <div class="admin-section">
+      <h3>Update Hero Banner</h3>
+      <input type="file" id="heroUpload" accept="image/*">
+      <button onclick="updateHero()">Update Hero</button>
+    </div>
+
+    <!-- Add New Product -->
+    <div class="admin-section">
+      <h3>Add New Product</h3>
+      <input type="text" id="newName" placeholder="Product Name">
+      <input type="number" id="newPrice" placeholder="Price">
+      <input type="text" id="newSizes" placeholder="Sizes (comma separated)">
+      <input type="file" id="newImage" accept="image/*">
+      <button onclick="addProduct()">Add Product</button>
+    </div>
+
+    <!-- Remove Product -->
+    <div class="admin-section">
+      <h3>Remove Product</h3>
+      <select id="removeSelect"></select>
+      <button onclick="removeProduct()">Remove Product</button>
+    </div>
+  </div>
+
+  <!-- Link to separate admin JS -->
+  <script src="admin.js"></script>
+</body>
+</html>
